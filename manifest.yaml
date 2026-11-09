@@ -51,14 +51,43 @@ data:
       Finance:
         style: column
       Developer:
-        style: column
+        style: row
+        columns: 4
+        initiallyCollapsed: false
+      Cheat Sheets:
+        style: row
+        columns: 4
+        initiallyCollapsed: false
+    disableCollapse: false
   custom.css: ""
   custom.js: ""
   bookmarks.yaml: |
     - Developer:
-        - Github:
-            - abbr: GH
-              href: https://github.com/hfolguera?tab=repositories
+      - Github:
+        - abbr: GH
+          href: https://github.com/hfolguera?tab=repositories
+    - Cheat Sheets:
+      - Linux commands:
+        - abbr: LX
+          href: https://linuxize.com/cheatsheet/linux-commands/
+      - SQL commands:
+        - abbr: SQL
+          href: https://www.geeksforgeeks.org/sql/sql-cheat-sheet/
+      - Oracle SQL*Plus:
+        - abbr: ORA
+          href: https://docs.oracle.com/en/database/oracle/oracle-database/19/sqpqr/index.html
+      - MongoDB commands:
+        - abbr: MDB
+          href: https://www.mongodb.com/docs/mongodb-shell/reference/cheatsheet/
+      - Kubernetes / kubectl:
+        - abbr: K8S
+          href: https://kubernetes.io/docs/reference/kubectl/quick-reference/
+      - Git:
+        - abbr: GIT
+          href: https://git-scm.com/cheat-sheet.pdf
+      - Docker:
+        - abbr: DOC
+          href: https://docs.docker.com/get-started/docker_cheatsheet.pdf
   services.yaml: |
     - Infrastructure:
       - Router:
@@ -208,9 +237,9 @@ data:
           statusStyle: dot
       - Jellyfin:
           icon: jellyfin.svg
-          href: "https://jellyfin.calfolguera.freemyip.com"
+          href: "jellyfin.calfolguera.freemyip.com"
           description: Collect, manage and stream media
-          siteMonitor: "https://jellyfin.calfolguera.freemyip.com"
+          siteMonitor: "jellyfin.calfolguera.freemyip.com"
           statusStyle: dot
       - RomM:
           icon: romm.svg
@@ -245,7 +274,7 @@ data:
           statusStyle: dot
     - Tools:
       - Isoflow:
-          icon: https://cdn-1.webcatalog.io/catalog/isoflow/isoflow-icon-filled-256.webp
+          icon: isoflow.png
           href: https://isoflow.calfolguera.freemyip.com
           description: Visual documentation for IT teams
           siteMonitor: https://isoflow.calfolguera.freemyip.com
@@ -286,7 +315,7 @@ data:
           siteMonitor: https://mealie.calfolguera.freemyip.com
           statusStyle: dot
       - LubeLogger:
-          icon: sh-lubelogger.png
+          icon: lubelogger.svg
           href: https://lubelogger.calfolguera.freemyip.com
           description: Self-Hosted, Open-Source, Unconventionally-Named Vehicle Maintenance Records and Fuel Mileage Tracker
           siteMonitor: https://lubelogger.calfolguera.freemyip.com
