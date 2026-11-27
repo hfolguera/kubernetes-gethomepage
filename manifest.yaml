@@ -237,9 +237,9 @@ data:
           statusStyle: dot
       - Jellyfin:
           icon: jellyfin.svg
-          href: "jellyfin.calfolguera.freemyip.com"
+          href: https://jellyfin.calfolguera.freemyip.com
           description: Collect, manage and stream media
-          siteMonitor: "jellyfin.calfolguera.freemyip.com"
+          siteMonitor: https://jellyfin.calfolguera.freemyip.com
           statusStyle: dot
       - RomM:
           icon: romm.svg
