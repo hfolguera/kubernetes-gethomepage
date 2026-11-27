@@ -294,13 +294,20 @@ data:
     - Smarthome:
       - Home Assistant:
           icon: home-assistant.png
-          href: http://homeassistant.calfolguera.com
+          href: https://homeassistant.calfolguera.freemyip.com
           description: Home Assistant
-          siteMonitor: http://homeassistant.calfolguera.com
+          siteMonitor: http://homeassistant.homeassistant:8123
           widget:
             type: homeassistant
-            url: http://homeassistant.calfolguera.com:8123
+            url: http://homeassistant.homeassistant:8123
             key: "{{HOMEPAGE_VAR_HOMEASSISTANT_TOKEN}}"
+            custom:
+              - state: sensor.temperatura_casa
+                label: Casa
+              - state: sensor.temperatura_exterior_vallirana
+                label: Exterior
+              - state: sensor.2_shellyem_channel_1_power
+                label: Consum
           statusStyle: dot
       - Frigate:
           icon: frigate.svg
@@ -471,6 +478,12 @@ spec:
           env:
           - name: HOMEPAGE_ALLOWED_HOSTS
             value: "homepage.calfolguera.freemyip.com,192.168.1.7,192.168.1.8,192.168.1.9:3000"
+          - name: HOMEPAGE_VAR_HOMEASSISTANT_TOKEN
+            valueFrom:
+              secretKeyRef:
+                name: homepage-homeassistant
+                key: token
+                optional: true
           envFrom:
             - secretRef:
                 name: homepage-widget-credentials
