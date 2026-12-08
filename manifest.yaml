@@ -274,7 +274,7 @@ data:
           statusStyle: dot
     - Tools:
       - Isoflow:
-          icon: isoflow.png
+          icon: https://cdn-1.webcatalog.io/catalog/isoflow/isoflow-icon-filled-256.webp?v=1714777410091
           href: https://isoflow.calfolguera.freemyip.com
           description: Visual documentation for IT teams
           siteMonitor: https://isoflow.calfolguera.freemyip.com
@@ -322,7 +322,7 @@ data:
           siteMonitor: https://mealie.calfolguera.freemyip.com
           statusStyle: dot
       - LubeLogger:
-          icon: lubelogger.svg
+          icon: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/lubelogger.png
           href: https://lubelogger.calfolguera.freemyip.com
           description: Self-Hosted, Open-Source, Unconventionally-Named Vehicle Maintenance Records and Fuel Mileage Tracker
           siteMonitor: https://lubelogger.calfolguera.freemyip.com
