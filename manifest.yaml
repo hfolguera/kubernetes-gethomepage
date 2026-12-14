@@ -100,7 +100,7 @@ data:
           icon: proxmox.png
           href: https://cf-vm-node1.calfolguera.com:8006/
           description: Hypervisor
-          siteMonitor: https://cf-vm-node1.calfolguera.com:8006/
+          siteMonitor: https://192.168.1.3:8006/
           widget:
             type: proxmox
             url: https://192.168.1.3:8006
@@ -230,10 +230,6 @@ data:
           href: http://192.168.1.11:32400/web
           description: Plex Media Server
           siteMonitor: http://192.168.1.11:32400/web
-          widget:
-            type: plex
-            url: http://192.168.1.11:32400
-            key: "{{HOMEPAGE_VAR_PLEX_TOKEN}}"
           statusStyle: dot
       - Jellyfin:
           icon: jellyfin.svg
@@ -482,6 +478,12 @@ spec:
             valueFrom:
               secretKeyRef:
                 name: homepage-homeassistant
+                key: token
+                optional: true
+          - name: HOMEPAGE_VAR_PROXMOX_TOKEN
+            valueFrom:
+              secretKeyRef:
+                name: homepage-proxmox
                 key: token
                 optional: true
           envFrom:
